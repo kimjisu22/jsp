@@ -10,6 +10,7 @@
 			<web-resource-name>BookMarket</web-resource-name>
 			<description></description>
 			<url-pattern>/addBook.jsp</url-pattern>
+			<url-pattern>/editBook.jsp</url-pattern>
 		</web-resource-collection>
 		<auth-constraint>
 			<description>권한 관리자명</description>
@@ -25,7 +26,7 @@
 	</login-config>
 	<error-page>
 		<error-code>404</error-code>
-		<loacation>/exceptionNoPage.jsp</loacation>
+		<location>/exceptionNoPage.jsp</location>
 	</error-page>
 	<filter>
 		<filter-name>LogFilter</filter-name>

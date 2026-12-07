@@ -8,6 +8,9 @@
 </head>
 <body>
 <header class="pb-3 mb-4 border-bottom">
+<div class="container">
+<div class="d-flex flex-wrap align-items-center justify-content-
+center justify-content-lg-start">
 <a href="./welcome.jsp" class="d-flex align-items-center text-dark text-decoration-none">
 		
 		<svg width="32" height="32" fill="currentColor" class="bi bi-house-fill" viewBox="0 0 16 16">
@@ -16,6 +19,14 @@
 		</svg>
 		<span class="fs-4">Home</span>
 		</a>
+		<ul class="nav nav-pills">
+			<li class="nav-item"><a href="./books.jsp" class="nav-link">도서 목록</a>
+			<li class="nav-item"><a href="./addBook.jsp" class="nav-link">도서 등록</a>
+			<li class="nav-item"><a href="./editBook.jsp?edit=update" class="nav-link">도서 수정</a>
+			<li class="nav-item"><a href="./editBook.jsp?edit=delete" class="nav-link">도서 삭제</a>
+		</ul>
+		</div>
+	</div>
 </header>
 </body>
 </html>

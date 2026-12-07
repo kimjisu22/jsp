@@ -2,6 +2,8 @@ package dao;
 
 import java.util.ArrayList;
 
+import dto.Book;
+
 public class BookRepository {
 	
 	private ArrayList<Book> listOfBooks = new ArrayList<Book>();
